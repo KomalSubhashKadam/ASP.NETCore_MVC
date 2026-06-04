@@ -7,7 +7,7 @@ namespace MVCWebApp.Models
         [Key]
         public int Id { get;set; }
         public string UserName { get; set; } = null;
-        public string Eamil { get; set; } = null;
+        public string Email { get; set; } = null;
         public string Password { get; set; } = null;
     }
 }
